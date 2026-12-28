@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.cache/
+data/train.csv
+data/test.csv
+.DS_Store

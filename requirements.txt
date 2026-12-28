@@ -1,0 +1,9 @@
+# Dependensi untuk menjalankan aplikasi web (Streamlit Community Cloud membaca file ini)
+streamlit==1.69.0
+pandas>=2.2
+numpy>=2.0
+scikit-learn==1.9.1
+xgboost==3.5.0
+joblib>=1.4
+plotly>=6.0
+tensorflow-cpu>=2.16

@@ -1,0 +1,5 @@
+# Dependensi tambahan untuk melatih ulang model (train.py)
+-r requirements.txt
+matplotlib>=3.8
+seaborn>=0.13
+shap>=0.46
