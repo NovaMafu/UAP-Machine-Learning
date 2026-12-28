@@ -2,7 +2,7 @@
 
 ### Prediksi Nilai Ujian Mahasiswa dengan XGBoost & Feedforward Neural Network + Explainable AI (SHAP)
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](LINK_LIVE_DEMO_DI_SINI)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](http://192.168.1.11:8501)
 ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
 ![Data](https://img.shields.io/badge/data-tabular%20630k%20rows-informational)
 
@@ -76,7 +76,7 @@ Memahami faktor mana yang paling berpengaruh membantu mahasiswa dan institusi me
 
 | Distribusi target | Korelasi numerik |
 |---|---|
-| ![](assets/eda_target_dist.png) | ![](assets/eda_correlation.png) |
+| ![](eda_target_dist.png) | ![](eda_correlation.png) |
 
 Korelasi `study_hours` dengan skor paling kuat (≈0,76), diikuti `class_attendance` (≈0,36) dan `sleep_hours` (≈0,17).
 
@@ -129,13 +129,13 @@ Evaluasi pada **126.000 data uji**:
 | Feedforward NN (Keras) | 8,915 | 7,142 | 0,7765 | 0,5741 | 0,5752 |
 | Ensemble (XGB 0,95 + FNN 0,05) | 8,743 | 6,970 | 0,7851 | 0,5833 | 0,5917 |
 
-![Perbandingan model](assets/model_comparison.png)
+![Perbandingan model](model_comparison.png)
 
-![Confusion matrix](assets/confusion_matrices.png)
+![Confusion matrix](confusion_matrices.png)
 
-![Aktual vs prediksi](assets/actual_vs_predicted.png)
+![Aktual vs prediksi](actual_vs_predicted.png)
 
-![Riwayat training FNN](assets/fnn_training_history.png)
+![Riwayat training FNN](fnn_training_history.png)
 
 ### Analisis
 1. **XGBoost adalah model terbaik** di semua metrik, tetapi selisihnya kecil: RMSE hanya 0,14 poin lebih baik daripada regresi linear.
@@ -159,7 +159,7 @@ SHAP (TreeSHAP) dihitung dari model XGBoost. Pada aplikasi, tiap prediksi disert
 
 | Ringkasan SHAP | Pentingnya fitur |
 |---|---|
-| ![](assets/shap_summary.png) | ![](assets/shap_importance.png) |
+| ![](shap_summary.png) | ![](shap_importance.png) |
 
 Rata-rata |SHAP| (poin skor): `study_hours` 11,9 · `class_attendance` 4,7 · `sleep_quality` 3,0 · `study_method` 2,9 ·
 `facility_rating` 2,4 · `sleep_hours` 2,0 · fitur lain < 0,2 (usia, gender, program studi, kesulitan ujian, akses internet).
