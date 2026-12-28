@@ -239,7 +239,7 @@ Hasil: `models/` (model, metrik) dan `assets/` (grafik). Semua tahap memakai see
 
 ## 🌐 Live Demo
 
-**https://LINK_LIVE_DEMO_DI_SINI.streamlit.app**
+**(http://192.168.1.11:8501)**
 
 ---
 
