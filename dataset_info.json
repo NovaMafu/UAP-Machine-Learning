@@ -1,0 +1,40 @@
+{
+  "n_rows": 630000,
+  "n_columns": 13,
+  "n_features": 11,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "target": "exam_score",
+  "target_mean": 62.50667216507936,
+  "target_std": 18.91688414632426,
+  "split": {
+    "train": 453600,
+    "validation": 50400,
+    "test": 126000
+  },
+  "processed_features": [
+    "age",
+    "study_hours",
+    "class_attendance",
+    "sleep_hours",
+    "sleep_quality",
+    "facility_rating",
+    "exam_difficulty",
+    "internet_access",
+    "gender_female",
+    "gender_male",
+    "gender_other",
+    "course_b.tech",
+    "course_b.sc",
+    "course_b.com",
+    "course_bca",
+    "course_bba",
+    "course_ba",
+    "course_diploma",
+    "study_method_coaching",
+    "study_method_self-study",
+    "study_method_mixed",
+    "study_method_group study",
+    "study_method_online videos"
+  ]
+}

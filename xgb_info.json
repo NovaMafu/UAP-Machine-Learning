@@ -1,0 +1,13 @@
+{
+  "params": {
+    "max_depth": 5,
+    "min_child_weight": 3,
+    "subsample": 1.0,
+    "colsample_bytree": 0.6,
+    "reg_lambda": 10,
+    "learning_rate": 0.06
+  },
+  "best_iteration": 1487,
+  "val_rmse": 8.762607074907834,
+  "train_seconds": 35.8
+}
